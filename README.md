@@ -23,14 +23,10 @@ This plugin for Opencode automatically spell-checks and corrects typos in user p
 
 ## Installation
 1. Copy `opencode-spellcheck-plugin.js` to your Opencode plugins directory (e.g., `/root/.config/opencode/plugins/`).
-2. Register the plugin in your Opencode configuration (e.g., `opencode.config.js`):
-   ```js
-   module.exports = {
-     plugins: [
-       require('./plugins/opencode-spellcheck-plugin.js')
-     ]
-   };
-   ```
+2. Place `opencode-spellcheck-plugin.js` in your Opencode plugin directory:
+   - For project-specific plugins: `.opencode/plugin/opencode-spellcheck-plugin.js`
+   - For global plugins: `~/.config/opencode/plugin/opencode-spellcheck-plugin.js`
+   Opencode will automatically load plugins from these locations; no manual registration in a config file is required.
 3. Ensure `aspell` is installed and available in your system PATH.
 
 ## Usage
